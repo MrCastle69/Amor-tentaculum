@@ -9,7 +9,7 @@
 
     <GeneDef>
         <defName>THostBody</defName>
-        <label>host body</label>
+        <label>Amor brood mother body</label>
         <description>Carriers of this gene have a body that has been turned into a breeding nest for Amor tentacles and their eggs.</description>
         <iconPath>Genes/Tentacle_Body</iconPath>
         <displayCategory>tent_genes_hider</displayCategory>
@@ -30,15 +30,7 @@
                     </li>
                 </ageGraphics>
             </li>
-            <li Class="EBSGFramework.EquipRestrictExtension">
-                <limitedToWeapons>
-                </limitedToWeapons>
-                <limitedToEquipments>
-                    <li>Apparel_CultistMask</li>
-                    <li>Apparel_Collar</li>
-                    <li>Apparel_VisageMask</li>
-                </limitedToEquipments>
-            </li>
+            
         </modExtensions>
     </GeneDef>
 
@@ -59,21 +51,13 @@
                     </li>
                 </ageGraphics>
             </li>
-            <li Class="EBSGFramework.EquipRestrictExtension">
-                <limitedToWeapons>
-                </limitedToWeapons>
-                <limitedToEquipments>
-                    <li>Apparel_CultistMask</li>
-                    <li>Apparel_Collar</li>
-                    <li>Apparel_VisageMask</li>
-                </limitedToEquipments>
-            </li>
+            
         </modExtensions>
     </GeneDef>
 
     <GeneDef>
         <defName>THostBodyM</defName>
-        <label>host body</label>
+        <label>Malum Brood mother body</label>
         <displayCategory>tent_genes_hider</displayCategory>
         <description>Carriers of this gene have a body that has been turned into a breeding nest for Malum tentacles and their eggs.</description>
         <iconPath>Genes/Tentacle_Body</iconPath>
@@ -92,15 +76,7 @@
                     </li>
                 </ageGraphics>
             </li>
-            <li Class="EBSGFramework.EquipRestrictExtension">
-                <limitedToWeapons>
-                </limitedToWeapons>
-                <limitedToEquipments>
-                    <li>Apparel_CultistMask</li>
-                    <li>Apparel_Collar</li>
-                    <li>Apparel_VisageMask</li>
-                </limitedToEquipments>
-            </li>
+            
         </modExtensions>
     </GeneDef>
 
@@ -119,6 +95,23 @@
       </li>
     </modExtensions>
     <displayOrderInCategory>802</displayOrderInCategory>
+  </GeneDef>
+  
+  <GeneDef ParentName="GeneGenitalTypeBase">
+    <defName>rjw_genes_tentinfest_Malegenitalia</defName>
+    <label>tentacle inhabited genitalia</label>
+    <displayCategory>tent_genes_hider</displayCategory>
+    <description>Carriers of this gene have genitalia permantly inhabited by Malum tentacles.</description>
+    <iconPath>Genes/Tentacle_Vagina</iconPath>
+    <modExtensions>
+      <li Class="RJW_Genes.GenitaliaTypeExtension">
+        <penis>TPenis</penis>
+		<vagina>Vagina</vagina>
+        <anus>TAnus</anus>
+        <breasts>TBreasts</breasts>
+      </li>
+    </modExtensions>
+    <displayOrderInCategory>803</displayOrderInCategory>
   </GeneDef>
 
     <GeneDef>
@@ -198,6 +191,74 @@
                         <severity>1</severity>
                         <bodyParts>
                             <li>Genitals</li>
+                        </bodyParts>
+                    </li>
+                </hediffsToApply>
+            </li>
+	</modExtensions>
+    </GeneDef>
+	
+	<GeneDef>
+        <defName>MalumHost</defName>
+        <label>Malum Brood Mother</label>
+        <displayCategory>tent_genes_hider</displayCategory>
+        <geneClass>EBSGFramework.HediffAdder</geneClass>
+        <description>This pawn has become a Malum brood mother and will forever be filled with tentacles.</description>
+        <displayOrderInCategory>0.1</displayOrderInCategory>
+        <modExtensions>
+	    <li Class="EBSGFramework.EBSGExtension">
+                <hediffsToApply>
+                    <li>
+                        <hediff>queenadultM</hediff>
+                        <onlyIfNew>true</onlyIfNew>
+                        <severity>0.01</severity>
+                    </li>
+                    <li>
+                        <hediff>tentaclegrowthVM</hediff>
+                        <onlyIfNew>true</onlyIfNew>
+                        <severity>1</severity>
+                        <bodyParts>
+                            <li>Genitals</li>
+                        </bodyParts>
+                    </li>
+                    <li>
+                        <hediff>tentaclegrowthSM</hediff>
+                        <onlyIfNew>true</onlyIfNew>
+                        <severity>1</severity>
+                        <bodyParts>
+                            <li>Stomach</li>
+                        </bodyParts>
+                    </li>
+                    <li>
+                        <hediff>SMStorage</hediff>
+                        <onlyIfNew>true</onlyIfNew>
+                        <severity>2</severity>
+                        <bodyParts>
+                            <li>Stomach</li>
+                        </bodyParts>
+                    </li>
+                    <li>
+                        <hediff>tentaclegrowthAM</hediff>
+                        <onlyIfNew>true</onlyIfNew>
+                        <severity>1</severity>
+                        <bodyParts>
+                            <li>Anus</li>
+                        </bodyParts>
+                    </li>
+                    <li>
+                        <hediff>AMStorage</hediff>
+                        <onlyIfNew>true</onlyIfNew>
+                        <severity>2</severity>
+                        <bodyParts>
+                            <li>Anus</li>
+                        </bodyParts>
+                    </li>
+                    <li>
+                        <hediff>AMtentacle</hediff>
+                        <onlyIfNew>true</onlyIfNew>
+                        <severity>1</severity>
+                        <bodyParts>
+                            <li>Anus</li>
                         </bodyParts>
                     </li>
                 </hediffsToApply>
